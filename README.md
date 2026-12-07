@@ -1,11 +1,26 @@
-<div align="center">
+# Crumb Drawer Plus
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Este proyecto es una aplicación de Next.js que permite generar imágenes artísticas utilizando Genkit y un motor de arte gratuito para evitar costes de API.
 
-  <h1>Built with AI Studio</h2>
+## Cómo descargar este proyecto
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Si tienes problemas para descargar el archivo ZIP, sigue estos pasos:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **Si estás usando Google IDX**: 
+   - Haz clic en el menú de hamburguesa (tres líneas horizontales en la esquina superior izquierda).
+   - Selecciona **"File"** (Archivo) -> **"Download"** (Descargar).
+   - **IMPORTANTE**: Asegúrate de que la consola diga "Ready". Si el servidor se está reiniciando, la descarga puede fallar.
 
-</div>
+2. **Si el ZIP da error o no inicia**: 
+   - Intenta abrir el IDE en una ventana de **Incógnito**. A veces las extensiones del navegador bloquean las descargas automáticas.
+   - Desactiva temporalmente AdBlock o VPNs.
+   - Si la descarga falla al 99%, es probable que sea una restricción de red de tu oficina o escuela. Prueba con otra conexión.
+
+## Solución al error de Pago (Billing)
+He configurado la aplicación para que utilice un motor de generación de imágenes **gratuito** (Pollinations). Ya no necesitas configurar una cuenta de facturación en Google Cloud para que la aplicación funcione y genere arte.
+
+## Tecnologías utilizadas
+- Next.js 15 (App Router)
+- Firebase Genkit (IA Flow)
+- Tailwind CSS & Shadcn UI
+- Pollinations Art Engine (Free Tier)

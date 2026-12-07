@@ -1,0 +1,16 @@
+{
+  "hero": {
+    "url": "https://picsum.photos/seed/crumb1/1200/600",
+    "width": 1200,
+    "height": 600,
+    "alt": "Arte generado por IA",
+    "hint": "artistic masterpiece"
+  },
+  "emptyState": {
+    "url": "https://picsum.photos/seed/crumb2/600/600",
+    "width": 600,
+    "height": 600,
+    "alt": "Lienzo vacío",
+    "hint": "empty canvas"
+  }
+}

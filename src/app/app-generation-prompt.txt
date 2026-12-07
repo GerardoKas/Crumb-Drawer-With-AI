@@ -1,0 +1,43 @@
+PROMPT PARA GENERAR CRUMB DRAWER PLUS
+
+Crea una aplicación web moderna utilizando Next.js (App Router), React, Tailwind CSS y Shadcn UI llamada "Crumb Drawer Plus".
+
+FUNCIONALIDAD PRINCIPAL:
+La aplicación debe permitir a los usuarios generar imágenes artísticas a partir de texto utilizando inteligencia artificial.
+
+ESTILOS ARTÍSTICOS INCLUIDOS:
+El usuario debe poder elegir entre una amplia gama de estilos mediante un selector:
+- Robert Crumb (estilo de cómic underground, blanco y negro con mucho tramado).
+- Jeroglífico Egipcio (tallado en piedra).
+- Cinematográfico (iluminación dramática, pantalla ancha).
+- Polaroid (estética analógica de los 70, borde blanco, sin desenfoque).
+- Tapiz Medieval (estilo woven texture).
+- Vitral Medieval (vidrio de colores con plomo).
+- Pintura Rupestre (textura de roca prehistórica).
+- Dibujo de niño pequeño (colores primarios, trazos simples).
+- Disney (animación 2D clásica).
+- Simpsons (piel amarilla, ojos redondos).
+- South Park (estética South Park Style).
+- Marc Chagall (onírico, figuras flotantes).
+- Van Gogh (post-impresionismo, pinceladas gruesas).
+- Egon Schiele (expresionismo austriaco, figuras distorsionadas).
+- Klimt (simbolismo dorado, patrones ornamentales).
+- Escher (arquitectura imposible, patrones geométricos).
+- Sin estilo (prompt directo).
+
+INTERFAZ DE USUARIO (UI):
+- Diseño responsivo con dos columnas en escritorio: izquierda para el formulario y derecha para el resultado.
+- Estética profesional: bordes redondeados, sombras suaves y una paleta de colores coherente (usando variables HSL).
+- Tipografía: Fuente "Literata" para un toque clásico y artístico.
+- Formulario: Un área de texto (Textarea) para el prompt y un selector (Select) para el estilo.
+- Botón de envío: Con estado de carga (spinner) y feedback visual ("Conjurando...").
+- Visualizador de imagen:
+  - Skeleton de carga durante la generación.
+  - Temporizador en tiempo real que muestre los segundos transcurridos.
+  - Imagen generada con opción de "Guardar Imagen" (descarga local).
+  - Estado vacío amigable antes de la primera generación.
+
+DETALLES TÉCNICOS:
+- Backend: Implementar un Genkit Flow que procese el estilo y llame a un servicio de generación de imágenes (preferiblemente uno gratuito para prototipado como Pollinations).
+- Notificaciones: Usar el componente Toast de Shadcn para errores.
+- Iconos: Utilizar Lucide-React.
